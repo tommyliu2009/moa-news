@@ -4,11 +4,17 @@
 
 - 網址：https://web9.subsidyking.tw/
 - 主題：農業部新聞與農業政策
-- 更新：2026-11-28（每日自動更新）
+- 更新：2026-11-29（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-11-28 農村好物「美味全壘打」結合棒球熱潮 精選在地好味搶攻年輕族群：https://www.ardswc.gov.tw/Home/News/press_more?id=24CACBC1EA2541EBACA1CFB9D064E8CE
+- 2026-11-28 115年11月蔬菜生產預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34485
+- 2026-11-28 115年11月果品生產預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34486
+- 2026-11-28 115年二期作雜糧產量預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34482
+- 2026-11-28 115年11月花卉預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34484
+- 2026-11-28 管理人員訓練課程：https://pest.aphia.gov.tw/BAPHIQ/wSite/baphiq/cp.jsp;jsessionid=5C0B275E334C8B6800761577001502C3?bId=G&dataId=B&cpId=4492
 - 2026-11-27 兩千種花卉in Life！2026臺灣花卉推介會11月27日至29日在臺北花博公園爭艷登場：https://crb.afa.gov.tw/index.php?code=list&flag=detail&ids=16&article_id=34559
 - 2026-11-27 公告屏東縣長治鄉、九如鄉及枋寮鄉為辦理香蕉及蓮霧115年薔琵颱風農業天然災害低利貸款地區：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10070
 - 2026-11-27 林下良品多元行銷拓新局 助攻林農收益增4成：https://www.forest.gov.tw/news/0079724
@@ -21,19 +27,13 @@
 - 2026-11-27 臺南9.5公噸圓糯米外銷英國 黃偉哲：持續拓展農產國際市場：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102683
 - 2026-11-27 DNA 資訊精準選拔大型洋蔥品種的分子育種技術：https://kmweb.moa.gov.tw/theme_data.php?theme=technology_news&id=11166
 - 2026-11-27 鳩之澤大眾池自 11 月 27 日（五）起，鳩之澤大眾池停止提供瓶裝礦泉水。：https://tps.forest.gov.tw/TPSWeb/wSite/ct?xItem=7106&ctNode=251&mp=1
+- 2026-11-27 115年特色農業旅遊場域認證暨農遊大使授證典禮 耀眼登場：https://www.ardswc.gov.tw/Home/News/press_more?id=7DD88607821744AC8CE4AC318F6AC2CC
 - 2026-11-26 請問向日葵的葉片邊緣黑黑的是怎麼了：https://kmweb.moa.gov.tw/knowledge_view.php?id=20402
 - 2026-11-26 公告新北市貢寮區為辦理魚塭養殖九孔、海膽115年1薔琵颱風農業天然災害現金救助地區。：https://www.fa.gov.tw/view.php?theme=Announcement_Info&subtheme=&id=626
 - 2026-11-26 嘉義農業試驗分所115年度 水稻田間溼穀招標公告(最新消息-農業部農業試驗所)：https://www.tari.gov.tw/sub/news/index-1.asp?Parser=22,38,651,635,,,5679,,,,,,,,,2011/12/28,2026/11/26
 - 2026-11-26 公告資訊-行政公告：https://www.tari.gov.tw/news/index-1.asp?Parser=9,4,750,,,,5680
 - 2026-11-26 預告修正「鮪延繩釣漁船赴印度洋作業管理辦法」部分條文(農業部漁業署)：https://www.fa.gov.tw/view.php?theme=Advancenoticeofdraftregulationsandorders&subtheme=&id=127&print=Y
 - 2026-11-26 助漁民冬季捕烏！水試所每4至7天定期更新「烏魚漁海況速報」：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=variety&id=102664
-- 2026-11-26 肥料經銷商出貨登錄作業手續費請領注意事項：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=187&article_id=34551
-- 2026-11-26 肥料供應商出貨登錄作業手續費請領注意事項：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=187&article_id=34550
-- 2026-11-26 肥料經銷點購肥登錄作業手續費請領注意事項：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=187&article_id=34552
-- 2026-11-26 全球首次確認水稻鉀轉運蛋白OsHAK1具有鉈轉運功能：https://kmweb.moa.gov.tw/theme_data.php?theme=technology_news&id=11165
-- 2026-11-25 國產金柑閃耀冬日 創意運用開啟全臺食尚新風味：https://crb.afa.gov.tw/index.php?code=list&flag=detail&ids=16&article_id=34548
-- 2026-11-25 蓬萊米陪伴臺灣100年 「蓬萊米百年特展暨市集活動」11/28-29華山盛大登場：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=185&article_id=34549
-- 2026-11-25 預告修正「鮪延繩釣漁船赴印度洋作業管理辦法」部分條文：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10060
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
