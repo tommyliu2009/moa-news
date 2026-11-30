@@ -4,36 +4,36 @@
 
 - 網址：https://web9.subsidyking.tw/
 - 主題：農業部新聞與農業政策
-- 更新：2026-11-30（每日自動更新）
+- 更新：2026-12-01（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
-- 2026-11-29 花蓮區農情月刊--展望十年有機農業前瞻論壇從驗證走向生態價值專家學者齊聚共創臺灣有機農業新未來--03：https://kmweb.moa.gov.tw/knowledgebase.php?id=432124
-- 2026-11-29 椰子剝殼加工機械之研發：https://kmweb.moa.gov.tw/knowledgebase.php?id=214333
-- 2026-11-28 農村好物「美味全壘打」結合棒球熱潮 精選在地好味搶攻年輕族群：https://www.ardswc.gov.tw/Home/News/press_more?id=24CACBC1EA2541EBACA1CFB9D064E8CE
-- 2026-11-28 115年11月蔬菜生產預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34485
-- 2026-11-28 115年11月果品生產預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34486
-- 2026-11-28 115年二期作雜糧產量預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34482
-- 2026-11-28 115年11月花卉預測：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=892&article_id=34484
-- 2026-11-28 管理人員訓練課程：https://pest.aphia.gov.tw/BAPHIQ/wSite/baphiq/cp.jsp;jsessionid=5C0B275E334C8B6800761577001502C3?bId=G&dataId=B&cpId=4492
-- 2026-11-28 農改場教你有機水稻病蟲草害管理撇步 請踴躍報名！：https://kmweb.moa.gov.tw/knowledgebase.php?id=314587
-- 2026-11-27 兩千種花卉in Life！2026臺灣花卉推介會11月27日至29日在臺北花博公園爭艷登場：https://crb.afa.gov.tw/index.php?code=list&flag=detail&ids=16&article_id=34559
-- 2026-11-27 公告屏東縣長治鄉、九如鄉及枋寮鄉為辦理香蕉及蓮霧115年薔琵颱風農業天然災害低利貸款地區：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10070
-- 2026-11-27 林下良品多元行銷拓新局 助攻林農收益增4成：https://www.forest.gov.tw/news/0079724
-- 2026-11-27 修正「供獸醫師（佐）治療犬貓及非經濟動物之人用藥物類別品項」部分規定，並自即日生效：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10068
-- 2026-11-27 公開蝴蝶蘭‘展壯黃金戀人’等5件植物品種權申請案如附件一覽表：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10065
-- 2026-11-27 公告即日起受理115年度印度洋大目鮪組及長鰭鮪組漁船申請分配600公噸（全魚重）大目鮪配額：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10064
-- 2026-11-27 臺東青農李俊儀榮獲全國傑出有機農民獎 深耕有機釋迦守護土地：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=quality_farmer&id=102686
-- 2026-11-27 新加坡苗栗月提前布局！星國通路來苗選好物 農產、農遊雙向拓商機：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri_life&id=102685
-- 2026-11-27 美方公布「結構性產能過剩」301調查報告農業部：我國農產銷美維持競爭優勢蝴蝶蘭等重要產品仍可豁免關稅：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102687
-- 2026-11-27 臺南9.5公噸圓糯米外銷英國 黃偉哲：持續拓展農產國際市場：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102683
-- 2026-11-27 DNA 資訊精準選拔大型洋蔥品種的分子育種技術：https://kmweb.moa.gov.tw/theme_data.php?theme=technology_news&id=11166
-- 2026-11-27 鳩之澤大眾池自 11 月 27 日（五）起，鳩之澤大眾池停止提供瓶裝礦泉水。：https://tps.forest.gov.tw/TPSWeb/wSite/ct?xItem=7106&ctNode=251&mp=1
-- 2026-11-27 115年特色農業旅遊場域認證暨農遊大使授證典禮 耀眼登場：https://www.ardswc.gov.tw/Home/News/press_more?id=7DD88607821744AC8CE4AC318F6AC2CC
-- 2026-11-27 【決標】農民退休儲金條例部分條文修正案系統功能增修計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344217.xml
-- 2026-11-27 【決標】宜員三泰三中排3-9小排等改善工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344333.xml
-- 2026-11-27 【決標】三義鄉龍騰村鐵道自行車周邊環境改善工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344415.xml
+- 2026-12-01 學校有哪些植物能吃：https://kmweb.moa.gov.tw/knowledge_view.php?id=20408
+- 2026-11-30 [臺北市]米糧俱樂部12月5、6日 中正紀念堂飄花生香！：https://academy.moa.gov.tw/theme.php?theme=news&id=news_1796029561
+- 2026-11-30 公告新北市貢寮區為辦理魚塭養殖九孔、海膽115年薔琵颱風農業天然災害現金救助地區：https://www.fa.gov.tw/view.php?theme=FisheriesAct_announcement&subtheme=&id=135
+- 2026-11-30 米糧俱樂部飄花生香！12月5、6日認識臺灣花生標章、玩遊戲拿好禮：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=307&article_id=34562
+- 2026-11-30 種子圖譜揭開作物營養與韌性的基因線索：https://kmweb.moa.gov.tw/theme_data.php?theme=technology_news&id=11168
+- 2026-11-30 【決標】116年度桃園管理處鐵器維護工作(開口契約)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345890.xml
+- 2026-11-30 【決標】阿⾥⼭軸帶旅運服務中⼼空間及周邊景觀改善計畫⼯程案第1次工程契約變更：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346117.xml
+- 2026-11-30 【決標】116年度一般事務及清潔人力勞務承攬：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346258.xml
+- 2026-11-30 【決標】農糧署南區分署臺南地區及高雄地區移動式發電機財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346270.xml
+- 2026-11-30 【決標】116年度勞務承攬工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346450.xml
+- 2026-11-30 【決標】115-116年資通管理系統功能增修：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346499.xml
+- 2026-11-30 【決標】115年變壓器設備汰換財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346635.xml
+- 2026-11-30 【決標】115年竹追1號旗山事業區第43林班面積30.9544公頃竹林擇伐更新及撫育工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346795.xml
+- 2026-11-30 【決標】115年宜蘭分署拖曳式碎木機採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346890.xml
+- 2026-11-30 【公開招標】116-117年林業保育署新竹分署森林育樂場域宣導解說摺頁印製工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71178797.xml
+- 2026-11-30 【公開招標】臺灣桃園國際機場第三航廈動植物檢疫辦公室裝修統包工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179673.xml
+- 2026-11-30 【公開招標】福山林業會館漏水及周邊改善工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179718.xml
+- 2026-11-30 【公開招標】冷鏈試驗場域及冷藏保存設備財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179784.xml
+- 2026-11-30 【公開招標】116-117年度資訊維護服務委外採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179800.xml
+- 2026-11-30 【公開招標】116年度合歡山森林遊樂區房務整理及環境清潔維護工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179936.xml
+- 2026-11-30 【公開招標】行政大樓辦公室整修(含室內裝修)工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180104.xml
+- 2026-11-30 【公開招標】116年度「花蓮縣治山防災設施維護及緊急搶修工程」：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180142.xml
+- 2026-11-30 【公開招標】液相層析四極柱串聯飛行時間質譜儀（LC/Q-TOF）系統1套：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180154.xml
+- 2026-11-30 【公開取得報價單或企劃書】115年度農科園區水族廠區W6廠房修繕及BA1d廠房屋頂防水：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-11-71179493.xml
+- 2026-11-30 【公開取得報價單或企劃書】116年度公私有林地土地覆蓋型三維圖資編修暨國有林航照樣點量測作業：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-11-71180132.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
