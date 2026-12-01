@@ -4,36 +4,36 @@
 
 - 網址：https://web9.subsidyking.tw/
 - 主題：農業部新聞與農業政策
-- 更新：2026-12-01（每日自動更新）
+- 更新：2026-12-02（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-02 太平山2027第一季觀星活動：https://recreation.forest.gov.tw/News/News?id=20261201001
 - 2026-12-01 學校有哪些植物能吃：https://kmweb.moa.gov.tw/knowledge_view.php?id=20408
-- 2026-11-30 [臺北市]米糧俱樂部12月5、6日 中正紀念堂飄花生香！：https://academy.moa.gov.tw/theme.php?theme=news&id=news_1796029561
-- 2026-11-30 公告新北市貢寮區為辦理魚塭養殖九孔、海膽115年薔琵颱風農業天然災害現金救助地區：https://www.fa.gov.tw/view.php?theme=FisheriesAct_announcement&subtheme=&id=135
-- 2026-11-30 米糧俱樂部飄花生香！12月5、6日認識臺灣花生標章、玩遊戲拿好禮：https://www.afa.gov.tw/cht/index.php?code=list&flag=detail&ids=307&article_id=34562
-- 2026-11-30 種子圖譜揭開作物營養與韌性的基因線索：https://kmweb.moa.gov.tw/theme_data.php?theme=technology_news&id=11168
-- 2026-11-30 【決標】116年度桃園管理處鐵器維護工作(開口契約)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71345890.xml
-- 2026-11-30 【決標】阿⾥⼭軸帶旅運服務中⼼空間及周邊景觀改善計畫⼯程案第1次工程契約變更：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346117.xml
-- 2026-11-30 【決標】116年度一般事務及清潔人力勞務承攬：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346258.xml
-- 2026-11-30 【決標】農糧署南區分署臺南地區及高雄地區移動式發電機財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346270.xml
-- 2026-11-30 【決標】116年度勞務承攬工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346450.xml
-- 2026-11-30 【決標】115-116年資通管理系統功能增修：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346499.xml
-- 2026-11-30 【決標】115年變壓器設備汰換財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346635.xml
-- 2026-11-30 【決標】115年竹追1號旗山事業區第43林班面積30.9544公頃竹林擇伐更新及撫育工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346795.xml
-- 2026-11-30 【決標】115年宜蘭分署拖曳式碎木機採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346890.xml
-- 2026-11-30 【公開招標】116-117年林業保育署新竹分署森林育樂場域宣導解說摺頁印製工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71178797.xml
-- 2026-11-30 【公開招標】臺灣桃園國際機場第三航廈動植物檢疫辦公室裝修統包工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179673.xml
-- 2026-11-30 【公開招標】福山林業會館漏水及周邊改善工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179718.xml
-- 2026-11-30 【公開招標】冷鏈試驗場域及冷藏保存設備財物採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179784.xml
-- 2026-11-30 【公開招標】116-117年度資訊維護服務委外採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179800.xml
-- 2026-11-30 【公開招標】116年度合歡山森林遊樂區房務整理及環境清潔維護工作：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71179936.xml
-- 2026-11-30 【公開招標】行政大樓辦公室整修(含室內裝修)工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180104.xml
-- 2026-11-30 【公開招標】116年度「花蓮縣治山防災設施維護及緊急搶修工程」：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180142.xml
-- 2026-11-30 【公開招標】液相層析四極柱串聯飛行時間質譜儀（LC/Q-TOF）系統1套：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180154.xml
-- 2026-11-30 【公開取得報價單或企劃書】115年度農科園區水族廠區W6廠房修繕及BA1d廠房屋頂防水：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-11-71179493.xml
-- 2026-11-30 【公開取得報價單或企劃書】116年度公私有林地土地覆蓋型三維圖資編修暨國有林航照樣點量測作業：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-11-71180132.xml
+- 2026-12-01 森林裡的聖誕奇遇！池南「定向小天使尋寶趣」邀親子闖關：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=activity&id=102730
+- 2026-12-01 近日降雨病害發生風險提高，籲請農友加強田間巡查及防治。高雄區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172529
+- 2026-12-01 秋涼時節慎防白粉病，籲請農友加強防範。臺南區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172526
+- 2026-12-01 轉作雜糧好收益，揪團做伙來!：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=186&article_id=34430
+- 2026-12-01 歐盟執委會預告修正執行條例（EU）2019/2072， 增修線蟲類有害生物及象耳豆根瘤線蟲之輸入檢疫規定，預計116年2月公告發布，自發布後第20天生效，並給予6個月緩衝期。(動植物防疫檢疫局桃園分署)：https://www.aphia.gov.tw/office/tyaphia/theme_data.php?theme=news&id=2487
+- 2026-12-01 接軌國際溯源管理 鰻苗捕撈溯源及出口制度12月1日上路：https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2282
+- 2026-12-01 鰻苗捕撈溯源管理應遵行事項：https://www.fa.gov.tw/view.php?theme=FisheriesAct_LAW&subtheme=&id=56
+- 2026-12-01 臺中龍井業者違規搬運廚餘入豬舍 依法裁罰50萬元：https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&id=21595
+- 2026-12-01 2026東興圳光藝節12月5日璀璨登場 邀您循光夜巡、探索百年水圳的城市記憶：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102727
+- 2026-12-01 詢問此植物是什麼：https://kmweb.moa.gov.tw/knowledge_view.php?id=20410
+- 2026-12-01 115年第26屆公共工程金質獎-公共設施維護管理獎特優：https://taichung.ardswc.gov.tw/About/show_detail?id=0aaf5230ec904a23980916982bbd5356
+- 2026-12-01 此棵檸檬樹還會發芽長葉子嗎：https://kmweb.moa.gov.tw/knowledge_view.php?id=20411
+- 2026-12-01 番茄開花結果正當時，籲請農友防治粉蝨預防病毒病。臺南區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172528
+- 2026-12-01 訂定「鰻苗捕撈溯源管理應遵行事項」，並自即日生效。：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10073
+- 2026-12-01 本分署徵求技工1名：https://erb.afa.gov.tw/index.php?code=list&flag=detail&ids=455&article_id=34565
+- 2026-12-01 嘉義農業試驗分所-單位簡介-主管介紹：https://www.tari.gov.tw/sub/content_type/index.asp?Parser=15,38,645,632
+- 2026-12-01 從航遙測圖資流通供應看我國法令政策年之演變：https://kmweb.moa.gov.tw/knowledgebase.php?id=389673
+- 2026-12-01 農業策略聯盟品管圈教育訓練計畫：https://kmweb.moa.gov.tw/knowledgebase.php?id=264801
+- 2026-12-01 中寮龍安內城清水社區農村再生建設先期規劃：https://kmweb.moa.gov.tw/knowledgebase.php?id=170370
+- 2026-12-01 【決標】班鳩分場加強型水平棚架網室工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347048.xml
+- 2026-12-01 【決標】「新式模組化種豬舍及周邊設施二期工程」第一次變更設計：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347120.xml
+- 2026-12-01 【決標】結合無人機光達與AI判釋之人工林碳匯相關係數精進計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347144.xml
+- 2026-12-01 【決標】113年度農田水利作業基金非事業用土地使用現況調查計畫(開口契約)(第3次後續擴充)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347180.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
