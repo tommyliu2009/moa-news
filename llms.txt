@@ -4,36 +4,36 @@
 
 - 網址：https://web9.subsidyking.tw/
 - 主題：農業部新聞與農業政策
-- 更新：2026-12-02（每日自動更新）
+- 更新：2026-12-03（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
 - 2026-12-02 太平山2027第一季觀星活動：https://recreation.forest.gov.tw/News/News?id=20261201001
-- 2026-12-01 學校有哪些植物能吃：https://kmweb.moa.gov.tw/knowledge_view.php?id=20408
-- 2026-12-01 森林裡的聖誕奇遇！池南「定向小天使尋寶趣」邀親子闖關：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=activity&id=102730
-- 2026-12-01 近日降雨病害發生風險提高，籲請農友加強田間巡查及防治。高雄區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172529
-- 2026-12-01 秋涼時節慎防白粉病，籲請農友加強防範。臺南區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172526
-- 2026-12-01 轉作雜糧好收益，揪團做伙來!：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=186&article_id=34430
-- 2026-12-01 歐盟執委會預告修正執行條例（EU）2019/2072， 增修線蟲類有害生物及象耳豆根瘤線蟲之輸入檢疫規定，預計116年2月公告發布，自發布後第20天生效，並給予6個月緩衝期。(動植物防疫檢疫局桃園分署)：https://www.aphia.gov.tw/office/tyaphia/theme_data.php?theme=news&id=2487
-- 2026-12-01 接軌國際溯源管理 鰻苗捕撈溯源及出口制度12月1日上路：https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2282
-- 2026-12-01 鰻苗捕撈溯源管理應遵行事項：https://www.fa.gov.tw/view.php?theme=FisheriesAct_LAW&subtheme=&id=56
-- 2026-12-01 臺中龍井業者違規搬運廚餘入豬舍 依法裁罰50萬元：https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&id=21595
-- 2026-12-01 2026東興圳光藝節12月5日璀璨登場 邀您循光夜巡、探索百年水圳的城市記憶：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102727
-- 2026-12-01 詢問此植物是什麼：https://kmweb.moa.gov.tw/knowledge_view.php?id=20410
-- 2026-12-01 115年第26屆公共工程金質獎-公共設施維護管理獎特優：https://taichung.ardswc.gov.tw/About/show_detail?id=0aaf5230ec904a23980916982bbd5356
-- 2026-12-01 此棵檸檬樹還會發芽長葉子嗎：https://kmweb.moa.gov.tw/knowledge_view.php?id=20411
-- 2026-12-01 番茄開花結果正當時，籲請農友防治粉蝨預防病毒病。臺南區農業改良場、防檢署及田邊好幫手關心您。-疫情預警：https://phis.aphia.gov.tw/article-1-102-172528
-- 2026-12-01 訂定「鰻苗捕撈溯源管理應遵行事項」，並自即日生效。：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10073
-- 2026-12-01 本分署徵求技工1名：https://erb.afa.gov.tw/index.php?code=list&flag=detail&ids=455&article_id=34565
-- 2026-12-01 嘉義農業試驗分所-單位簡介-主管介紹：https://www.tari.gov.tw/sub/content_type/index.asp?Parser=15,38,645,632
-- 2026-12-01 從航遙測圖資流通供應看我國法令政策年之演變：https://kmweb.moa.gov.tw/knowledgebase.php?id=389673
-- 2026-12-01 農業策略聯盟品管圈教育訓練計畫：https://kmweb.moa.gov.tw/knowledgebase.php?id=264801
-- 2026-12-01 中寮龍安內城清水社區農村再生建設先期規劃：https://kmweb.moa.gov.tw/knowledgebase.php?id=170370
-- 2026-12-01 【決標】班鳩分場加強型水平棚架網室工程：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347048.xml
-- 2026-12-01 【決標】「新式模組化種豬舍及周邊設施二期工程」第一次變更設計：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347120.xml
-- 2026-12-01 【決標】結合無人機光達與AI判釋之人工林碳匯相關係數精進計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347144.xml
-- 2026-12-01 【決標】113年度農田水利作業基金非事業用土地使用現況調查計畫(開口契約)(第3次後續擴充)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347180.xml
+- 2026-12-02 東山龍眼好滋味 鮮食加工兩相宜：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=186&article_id=34431
+- 2026-12-02 漁村的鮮 萬家的味 虱目魚全魚利用 臺東樹豆入菜展現山海風味：https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2274&font-size=m
+- 2026-12-02 牛埔泥岩 惡地的轉型新生之路：https://www.ardswc.gov.tw/Home/Topic/show_detail?id=e0c2646473f94a5c8d9f77d7b006c64b
+- 2026-12-02 辦理「農村區域亮點計畫」區域亮點主軸、發展區域公告乙案。：https://taipei.ardswc.gov.tw/News/proclamation_more?id=9d09f8111f7d460e81810f0c25c96f9e
+- 2026-12-02 116年度創新研究計畫公開徵求公告：https://www.ardswc.gov.tw/Home/common/go?id=489
+- 2026-12-02 農業部116年度補助科技計畫申請作業期程公告：https://www.ardswc.gov.tw/Home/News/news_more?id=f6666615f93f4bd3a5a94557b8b0d817
+- 2026-12-02 島嶼散步─農村水保生活誌 第11期（水土保持季刊）：https://ezgo.ardswc.gov.tw/zh-tw/publication/53/
+- 2026-12-02 島嶼散步─農村水保生活誌 第12期（水土保持季刊）：https://ezgo.ardswc.gov.tw/zh-tw/publication/54/
+- 2026-12-02 公告新北市貢寮區為辦理魚塭養殖九孔、海膽115年薔琵颱風農業天然災害現金救助地區(農業部漁業署)：https://www.fa.gov.tw/view.php?theme=Announcement_Info&subtheme=&id=626&print=Y
+- 2026-12-02 本署116年度發展農遊場域特色輔導計畫研提原則，請洽所屬各分署辦理計畫研提工作：https://www.ardswc.gov.tw/Home/News/news_more?id=ef20adbe8463438a9461434583a2ed75
+- 2026-12-02 請問這是什麼植物？：https://kmweb.moa.gov.tw/knowledge_view.php?id=20413
+- 2026-12-02 鳥語花香 鳥類研習班：https://recreation.forest.gov.tw/Education/Course?id=AWD-C1605
+- 2026-12-02 礦野之習 地質礦物研習：https://recreation.forest.gov.tw/Education/Course?id=AWD-C1606
+- 2026-12-02 新聞最前線> 最新消息> 宜蘭縣農會打造亮點直銷站串聯在地農產拓展行銷通路：https://erb.afa.gov.tw/index.php?code=list&flag=detail&ids=454&article_id=34576
+- 2026-12-02 訊息專區-最新消息-林鐵青春山腳線成果展「曬曬竹崎」循著陽光走讀阿里山腳的溫暖故事：https://afrch.forest.gov.tw/AllNews/0079735
+- 2026-12-02 野生動物調查研習班3.0：https://recreation.forest.gov.tw/Education/Course?id=AWD-C1603
+- 2026-12-02 公告「明台產物家禽禽流感保險」：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10075
+- 2026-12-02 公告新竹縣(芎林鄉及橫山鄉除外)為辦理茂谷柑115年薔琵颱風農業天然災害現金救助地區。：https://www.moa.gov.tw/theme_data.php?theme=publication&id=10076
+- 2026-12-02 新聞最前線> 最新消息> 中部甘藷綿密香甜上市：https://crb.afa.gov.tw/index.php?code=list&flag=detail&ids=17&article_id=34570
+- 2026-12-02 實名制購肥上路穩定市場供需助省成本(臺灣時報17)-洋桔梗主題館：https://kmweb.moa.gov.tw/subject/subject.php?id=66550
+- 2026-12-02 臺灣農會百大精品評選113件獲選(臺灣時報5)-洋桔梗主題館：https://kmweb.moa.gov.tw/subject/subject.php?id=66541
+- 2026-12-02 挺過颱風豪雨考驗 嘉義分署工程逾九成五功能正常：https://www.forest.gov.tw/news/0079742
+- 2026-12-02 農會百大精品喜迎20週年！80家農會、113項精選農特產品榮耀登場：https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=102748
+- 2026-12-02 國產稻米多元加值「後壁洋香瓜米乖乖」正式上市，展現好米新魅力：https://srb.afa.gov.tw/index.php?code=list&flag=detail&ids=186&article_id=34434
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
